@@ -1,6 +1,6 @@
 # Junaid Khan — Portfolio Site
 
-https://junedkhan20.github.io/junaidkhan.github.io/#top
+[https://junedkhan20.github.io/junaidkhan.github.io/#top](https://junedkhan20.github.io/junaidkhan.dev/)
 
 Single-page portfolio for Junaid Khan (AI Engineer/ Frontend Engineer / Full-Stack Developer)
 
